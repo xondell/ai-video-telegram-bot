@@ -93,3 +93,9 @@ python3 -m venv .venv
 ```
 
 These checks are separate from deployment and real provider generation. Deployment instructions are in [DEPLOYMENT.md](DEPLOYMENT.md).
+
+## Checkout entry points
+
+The Python project is defined by [pyproject.toml](pyproject.toml); [requirements.txt](requirements.txt) is the separate dependency list. The application starts in [app/main.py](app/main.py), deployment routing is in [vercel.json](vercel.json), and forward database changes are in [supabase/migrations](supabase/migrations).
+
+Use the focused test commands above for budget/planning changes. Running [deploy_all.sh](deploy_all.sh) performs external provisioning and webhook configuration; it is not a local test command.
